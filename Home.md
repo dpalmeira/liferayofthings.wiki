@@ -8,5 +8,4 @@ In November 2014 I read and Gartner's study about the importance of **Internet o
 
 1) The main idea is that users can access to Liferay Portal by using mobiles, tablets or desktops, but what's happened with the rest of devices? In a near future, each user will count with more and more devices, from their wereables, smart homes, smart cities, etc... **This is the authentic machine revolution!**
 
-
-
+![The authentic machine revolution!](https://github.com/dpalmeira/liferayofthings.wiki.git/images/LiferayOfThings_LR6.2-EN_v1.0/Diapositiva03.jpg)
