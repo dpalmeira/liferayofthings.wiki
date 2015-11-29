@@ -8,4 +8,4 @@ In November 2014 I read and Gartner's study about the importance of **Internet o
 
 1. [Main Idea - Rise of the Machines](https://github.com/dpalmeira/liferayofthings/wiki/Main-Idea---Rise-of-the-Machines)
 
-[2. The Key - Mosquitto Server and Liferay Portal Integration](https://github.com/dpalmeira/liferayofthings/wiki/The-Key---Mosquitto-Server-and-Liferay-Portal-Integration)
+2. [The Key - Mosquitto Server and Liferay Portal Integration](https://github.com/dpalmeira/liferayofthings/wiki/The-Key---Mosquitto-Server-and-Liferay-Portal-Integration)
