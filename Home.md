@@ -6,5 +6,5 @@ This solution has been presented in the past **Liferay Symposium 2015 (Madrid)**
 
 In November 2014 I read and Gartner's study about the importance of **Internet of Things** (IoT) for the year 2020, and I've decided to investigate a solution in order to connect devices with Liferay Portal.
 
-* [1) Main Idea - Rise of the Machines](https://github.com/dpalmeira/liferayofthings/wiki/Main-Idea---Rise-of-the-Machines)
-* 2) The Key - Mosquitto + Liferay Integration
+[1) Main Idea - Rise of the Machines](https://github.com/dpalmeira/liferayofthings/wiki/Main-Idea---Rise-of-the-Machines)
+2) The Key - Mosquitto + Liferay Integration
