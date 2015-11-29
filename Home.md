@@ -11,3 +11,5 @@ In November 2014 I read and Gartner's study about the importance of **Internet o
 2. [The Key - Mosquitto Server and Liferay Portal Integration](https://github.com/dpalmeira/liferayofthings/wiki/2.-The-Key---Mosquitto-Server-and-Liferay-Portal-Integration)
 
 3. [LiferayOfThings Plugin](https://github.com/dpalmeira/liferayofthings/wiki/3.-LiferayOfThings-Plugin)
+
+4. [Use Case 1: Fitbit Activity Monitor](https://github.com/dpalmeira/liferayofthings/wiki/4.-Fitbit-Activity-Monitor)
