@@ -12,4 +12,4 @@ In November 2014 I read and Gartner's study about the importance of **Internet o
 
 3. [LiferayOfThings Plugin](https://github.com/dpalmeira/liferayofthings/wiki/3.-LiferayOfThings-Plugin)
 
-4. [Use Case 1: Fitbit Activity Monitor](https://github.com/dpalmeira/liferayofthings/wiki/4.-Use-case-1-Fitbit-Activity-Monitor)
+4. [Use case 1: Fitbit Activity Monitor](https://github.com/dpalmeira/liferayofthings/wiki/4.-Use-case-1-Fitbit-Activity-Monitor)
