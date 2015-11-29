@@ -15,3 +15,5 @@ In November 2014 I read and Gartner's study about the importance of **Internet o
 4. [Use case 1: Fitbit Activity Monitor](https://github.com/dpalmeira/liferayofthings/wiki/4.-Use-case-1-Fitbit-Activity-Monitor)
 
 5. [Use case 2: Pills Reminder Project](https://github.com/dpalmeira/liferayofthings/wiki/5.-Use-case-2-Pills-Reminder-Project)
+
+6. [Use case 3: Raspberry Temp and Light](https://github.com/dpalmeira/liferayofthings/wiki/6.-Use-case-3-Raspberry-Temp-and-Light)
